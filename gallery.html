@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Book Haven Bookstore - Gallery</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <img src="images/logo.png" alt="Book Haven Logo" id="logo">
+    <h1>Book Haven Bookstore</h1>
+    <nav>
+        <a href="index.html">Home</a> |
+        <a href="gallery.html">Gallery</a> |
+        <a href="about.html">About Us</a> |
+        <a href="events.html">Events</a>
+    </nav>
+</header>
+
+<main>
+    <h2>Book Gallery</h2>
+
+    <table border="1">
+        <tr>
+            <td>
+                <img src="images/Client3_Book1.png" alt="Book 1"><br>
+                <button class="add-to-cart" data-item="Book 1">
+                    Add to Cart
+                </button>
+            </td>
+
+            <td>
+                <img src="images/Client3_Book2.png" alt="Book 2"><br>
+                <button class="add-to-cart" data-item="Book 2">
+                    Add to Cart
+                </button>
+            </td>
+
+            <td>
+                <img src="images/Client3_Book3.png" alt="Book 3"><br>
+                <button class="add-to-cart" data-item="Book 3">
+                    Add to Cart
+                </button>
+            </td>
+        </tr>
+    </table>
+
+    <br>
+
+    <button id="viewCart">View Cart</button>
+    <button id="clearCart">Clear Cart</button>
+    <button id="processOrder">Process Order</button>
+
+    <!-- REQUIRED FOR VIEW CART -->
+    <div id="cartDisplay"></div>
+
+</main>
+
+<footer>
+    <p>&copy; 2026 Book Haven Bookstore</p>
+
+    <label for="subscribeEmail">Subscribe to our newsletter</label><br>
+    
+    <input type="email" id="subscribeEmail" placeholder="Enter your email">
+<button id="subscribeBtn">Subscribe</button>
+
+</footer>
+
+
+<script src="script.js"></script>
+
+</body>
+</html>
